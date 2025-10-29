@@ -1,0 +1,178 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mrs. Smith's 2nd Grade Safari Welcome</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Custom Tailwind Configuration for Jungle Theme Colors and Fonts
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'safari-bg': '#FFFBEB', // Light Cream/Sand
+                        'jungle-green': '#16A34A', // Vibrant Green
+                        'sun-yellow': '#FACC15', // Bright Yellow
+                        'earth-brown': '#78350F', // Rich Brown
+                        'leaf-green': '#365314', // Dark Text Green
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for the jungle/safari feel */
+        .card-shadow {
+            box-shadow: 8px 8px 0px 0px rgba(120, 53, 15, 0.7); /* Earth Brown shadow */
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card-shadow:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 12px 12px 0px 0px rgba(120, 53, 15, 0.9);
+        }
+        .section-header {
+            font-size: 2.5rem; /* Larger font for headers */
+            line-height: 1.1;
+        }
+    </style>
+</head>
+
+<body class="bg-safari-bg min-h-screen p-4 sm:p-8 font-sans text-leaf-green">
+
+    <!-- Header Section -->
+    <header class="text-center mb-10 p-6 bg-sun-yellow rounded-3xl border-4 border-earth-brown card-shadow">
+        <h1 class="text-4xl sm:text-6xl font-extrabold text-earth-brown drop-shadow-lg">
+            Welcome to the 2nd Grade Safari! 🦒
+        </h1>
+        <p class="text-xl sm:text-2xl font-semibold mt-2 text-jungle-green">
+            Mrs. Smith's Adventurers
+        </p>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-7xl mx-auto grid gap-8 lg:grid-cols-3">
+
+        <!-- 1. About Mrs. Smith Section -->
+        <section class="lg:col-span-1 p-6 bg-white border-4 border-jungle-green rounded-3xl card-shadow">
+            <h2 class="section-header font-bold mb-4 text-jungle-green">
+                🦁 About Mrs. Smith
+            </h2>
+            <div class="space-y-4 text-lg">
+                <p>
+                    Hello, brave explorers! I'm Mrs. Smith, and I'm so excited to be your guide on this 2nd-grade adventure! This will be my 8th year teaching, and I love watching my students discover new things every day.
+                </p>
+                <p>
+                    I believe in learning through fun, teamwork, and kindness. When I'm not in the classroom, I love hiking (just like a real safari!), reading, and spending time with my family. Let's make this year an amazing journey of growth and discovery!
+                </p>
+                <div class="mt-4 p-3 bg-sun-yellow rounded-xl border-2 border-earth-brown text-center font-semibold text-earth-brown">
+                    📧 Best way to contact me: <a href="mailto:mrs.smith@school.edu" class="underline hover:text-jungle-green">mrs.smith@school.edu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Our Class Schedule Section -->
+        <section class="lg:col-span-2 p-6 bg-sun-yellow border-4 border-earth-brown rounded-3xl card-shadow">
+            <h2 class="section-header font-bold mb-4 text-earth-brown">
+                ⏰ Our Class Schedule
+            </h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white rounded-xl border-2 border-jungle-green shadow-md">
+                    <thead class="bg-jungle-green text-white">
+                        <tr>
+                            <th class="py-3 px-4 text-left text-xl font-semibold rounded-tl-lg">Time</th>
+                            <th class="py-3 px-4 text-left text-xl font-semibold rounded-tr-lg">Activity 🐾</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200 text-leaf-green text-lg">
+                        <tr class="hover:bg-amber-100 transition duration-150">
+                            <td class="py-3 px-4 font-bold">8:00 - 8:30</td>
+                            <td class="py-3 px-4">Morning Meeting & Attendance</td>
+                        </tr>
+                        <tr class="bg-amber-50 hover:bg-amber-100 transition duration-150">
+                            <td class="py-3 px-4 font-bold">8:30 - 9:45</td>
+                            <td class="py-3 px-4">Reading Workshop (The Reading Watering Hole)</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100 transition duration-150">
+                            <td class="py-3 px-4 font-bold">9:45 - 10:30</td>
+                            <td class="py-3 px-4">Specials (Art, Music, PE, Library)</td>
+                        </tr>
+                        <tr class="bg-amber-50 hover:bg-amber-100 transition duration-150">
+                            <td class="py-3 px-4 font-bold">10:30 - 11:30</td>
+                            <td class="py-3 px-4">Math (Counting Camels and More!)</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100 transition duration-150">
+                            <td class="py-3 px-4 font-bold">11:30 - 12:15</td>
+                            <td class="py-3 px-4">Lunch & Recess (Time to Roar!)</td>
+                        </tr>
+                        <tr class="bg-amber-50 hover:bg-amber-100 transition duration-150">
+                            <td class="py-3 px-4 font-bold">12:15 - 1:15</td>
+                            <td class="py-3 px-4">Writing Workshop</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100 transition duration-150">
+                            <td class="py-3 px-4 font-bold">1:15 - 2:00</td>
+                            <td class="py-3 px-4">Science/Social Studies (Exploring the Habitat)</td>
+                        </tr>
+                        <tr class="bg-amber-50 hover:bg-amber-100 transition duration-150">
+                            <td class="py-3 px-4 font-bold">2:00 - 2:30</td>
+                            <td class="py-3 px-4">D.E.A.R. Time & Dismissal Prep</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. Fun Links for Kids Section -->
+        <section class="lg:col-span-3 p-6 bg-jungle-green border-4 border-leaf-green rounded-3xl card-shadow">
+            <h2 class="section-header font-bold mb-4 text-sun-yellow">
+                🌳 Fun Links for Kids
+            </h2>
+            <p class="text-xl text-white mb-6">
+                Ready to explore? These links are safe, educational, and super fun!
+            </p>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Link Card 1 -->
+                <a href="https://example.com/math-games" target="_blank" class="block p-4 bg-white rounded-xl shadow-lg hover:bg-amber-50 transition card-shadow">
+                    <div class="flex items-center space-x-3">
+                        <span class="text-3xl">🔢</span>
+                        <div>
+                            <p class="text-lg font-bold text-jungle-green">Math Mania</p>
+                            <p class="text-sm text-leaf-green">Practice your counting and basic facts!</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- Link Card 2 -->
+                <a href="https://example.com/reading-adventures" target="_blank" class="block p-4 bg-white rounded-xl shadow-lg hover:bg-amber-50 transition card-shadow">
+                    <div class="flex items-center space-x-3">
+                        <span class="text-3xl">📚</span>
+                        <div>
+                            <p class="text-lg font-bold text-jungle-green">Story Safari</p>
+                            <p class="text-sm text-leaf-green">Read-alouds and interactive stories.</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- Link Card 3 -->
+                <a href="https://example.com/animal-facts" target="_blank" class="block p-4 bg-white rounded-xl shadow-lg hover:bg-amber-50 transition card-shadow">
+                    <div class="flex items-center space-x-3">
+                        <span class="text-3xl">🐒</span>
+                        <div>
+                            <p class="text-lg font-bold text-jungle-green">Animal Explorer</p>
+                            <p class="text-sm text-leaf-green">Learn cool facts about jungle creatures.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-10 p-4 text-center text-sm text-leaf-green border-t-4 border-jungle-green">
+        <p>Mrs. Smith's 2nd Grade Class | Ready for a great year! 🗺️</p>
+    </footer>
+
+</body>
+</html>
